@@ -1,4 +1,4 @@
-## mvp list
+# mvp list
 
 [accord](https://accord-chat.herokuapp.com/), a clone of [discord](https://www.discord.com), is an instant messaging application where users can send each other direct messages and joins servers to join accord communities.
 
@@ -32,12 +32,17 @@ this project implements the following mvps:
 
 ### 7. production README (0.5 days)
 
+***
 
-
-## bonus
+# bonus
 ### search message history
 + users can search through old messages in their direct messages
 ### text editors
++ users can edit their messages through keyboard shortcuts (i.e. cmd+b to bold text)
 ### server roles
-### voice chat
-+ users can
++ users can CRUD roles for servers they are in
++ users can assign roles to other users
+### voice channels
++ users can CRUD voice channels
++ users have access to the voice channels in their servers
++ users can join voice channels to talk in real time using microphones
