@@ -1,5 +1,3 @@
-# mvp list
-
 [accord](https://accord-chat.herokuapp.com/), a clone of [discord](https://www.discord.com), is an instant messaging application where users can send each other direct messages and joins servers to join accord communities.
 
 this project implements the following mvps:
