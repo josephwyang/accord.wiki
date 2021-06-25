@@ -74,17 +74,19 @@
 + index on `[:user_id, :friend_id], unique: true`
 
 ## messages
-| column name  | data type | details               |
-|--------------|-----------|-----------------------|
-| `id`         | integer   | not null, primary key |
-| `sender_id`  | integer   | not null, indexed     |
-| `chat_id`    | integer   | not null, indexed     |
-| `chat_type`  | string    | not null              |
-| `body`       | string    | not null              |
-| `created_at` | datetime  | not null              |
-| `updated_at` | datatime  | not null              |
+| column name          | data type | details               |
+|----------------------|-----------|-----------------------|
+| `id`                 | integer   | not null, primary key |
+| `sender_id`          | integer   | not null, indexed     |
+| `replied_message_id` | integer   | indexed               |
+| `chat_id`            | integer   | not null, indexed     |
+| `chat_type`          | string    | not null              |
+| `body`               | string    | not null              |
+| `created_at`         | datetime  | not null              |
+| `updated_at`         | datatime  | not null              |
 
 + `sender_id` references `users`
++ `replied_message_id` references `messages`
 + `chat_id` references `chats`
 + `chat_type` can be "Channel" or "DM" to utilize polymorphic associations
 
