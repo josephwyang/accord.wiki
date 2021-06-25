@@ -13,11 +13,11 @@
 | `updated_at`      | datatime  | not null                   |
 
 + `username` has a minimum length of 2
-+ index on `[:username, :tag], unique: true`
 + `tag` has a minimum length of 4
++ index on `[:username, :tag], unique: true`
 + passwords (used to create `password_digests`) has a minimum length of 6
 
-## friends
+## friendships
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | `id`         | integer   | not null, primary key |
@@ -38,7 +38,16 @@
 | `created_at` | datetime  | not null              |
 | `updated_at` | datatime  | not null              |
 
-## members
+## channels
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `id`         | integer   | not null, primary key |
+| `server_id`  | integer   | not null, indexed     |
+| `name`       | string    | not null              |
+| `created_at` | datetime  | not null              |
+| `updated_at` | datatime  | not null              |
+
+## memberships
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | `id`         | integer   | not null, primary key |
@@ -55,36 +64,41 @@
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | `id`         | integer   | not null, primary key |
-| `user_a_id`  | integer   | not null, indexed     |
-| `user_b_id`  | integer   | not null, indexed     |
+| `user_id`    | integer   | not null, indexed     |
+| `friend_id`  | integer   | not null, indexed     |
 | `created_at` | datetime  | not null              |
 | `updated_at` | datatime  | not null              |
 
-+ `user_a_id` references `users`
-+ `user_b_id` references `users`
-+ index on `[:user_a_id, :user_b_id], unique: true`
++ `user_id` references `users`
++ `friend_id` references `users`
++ index on `[:user_id, :friend_id], unique: true`
 
 ## messages
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | `id`         | integer   | not null, primary key |
 | `sender_id`  | integer   | not null, indexed     |
+| `chat_id`    | integer   | not null, indexed     |
+| `chat_type`  | string    | not null              |
 | `body`       | string    | not null              |
 | `created_at` | datetime  | not null              |
 | `updated_at` | datatime  | not null              |
 
 + `sender_id` references `users`
++ `chat_id` references `chats`
++ `chat_type` can be "Channel" or "DM" to utilize polymorphic associations
+
 
 ## reactions
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | `id`         | integer   | not null, primary key |
-| `sender_id`  | integer   | not null, indexed     |
+| `reactor_id` | integer   | not null, indexed     |
 | `message_id` | integer   | not null, indexed     |
 | `emoji`      | string    | not null              |
 | `created_at` | datetime  | not null              |
 | `updated_at` | datatime  | not null              |
 
-+ `sender_id` references `users`
++ `reactor_id` references `users`
 + `message_id` references `messages`
-+ index on `[:sender_id, :message_id], unique: true`
++ index on `[:reactor_id, :message_id], unique: true`
