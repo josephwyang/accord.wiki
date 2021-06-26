@@ -182,13 +182,18 @@
     }
   },
 
+  // holds information about the user interface
   ui: {
     loading: false,
     modal: "userInfo" // false if no modal is open
   },
+
+  // holds information about the current session
   session: {
     currentUserId: 45
   },
+
+  // holds information about any error messages
   errors: {
     login: ["invalid email or password"],
     messageSubmit: ["a message must have be under 2000 characters"]
