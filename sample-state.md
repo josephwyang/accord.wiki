@@ -180,6 +180,18 @@
         emoji: "path/to/yellow_heart.img"
       }
     }
+  },
+
+  ui: {
+    loading: false,
+    modal: "userInfo" // false if no modal is open
+  },
+  session: {
+    currentUserId: 45
+  },
+  errors: {
+    login: ["invalid email or password"],
+    messageSubmit: ["a message must have be under 2000 characters"]
   }
 }
 ```
