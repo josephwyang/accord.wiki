@@ -169,14 +169,14 @@
     reactions: {
       175: {
         id: 175,
-        reactor_id: 8,
-        message_id: 737,
+        reactorId: 8,
+        messageId: 737,
         emoji: "path/to/heart_eyes.img"
       },
       336: {
         id: 336,
-        reactor_id: 45,
-        message_id: 433,
+        reactorId: 45,
+        messageId: 433,
         emoji: "path/to/yellow_heart.img"
       }
     }
