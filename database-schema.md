@@ -5,6 +5,7 @@
 | `username`        | string    | not null, limit: 32        |
 | `email`           | string    | not null, indexed, unique  |
 | `password_digest` | string    | not null                   |
+| `image_url`       | string    |                            |
 | `date_of_birth`   | date      |                            |
 | `tag`             | string    | not null, limit: 4         |
 | `phone_number`    | string    | indexed, unique, limit: 11 |
@@ -35,6 +36,7 @@
 |--------------|-----------|-----------------------|
 | `id`         | integer   | not null, primary key |
 | `name`       | string    | not null              |
+| `image_url`  | string    |                       |
 | `created_at` | datetime  | not null              |
 | `updated_at` | datatime  | not null              |
 
@@ -47,7 +49,7 @@
 | `created_at` | datetime  | not null              |
 | `updated_at` | datatime  | not null              |
 
-## memberships
+## memberships 
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | `id`         | integer   | not null, primary key |
@@ -81,7 +83,7 @@
 | `replied_message_id` | integer   | indexed               |
 | `chat_id`            | integer   | not null, indexed     |
 | `chat_type`          | string    | not null              |
-| `body`               | string    | not null              |
+| `body`               | text      | not null, limit: 2000 |
 | `created_at`         | datetime  | not null              |
 | `updated_at`         | datatime  | not null              |
 
