@@ -4,7 +4,7 @@ this project implements the following mvps:
 
 ### 1. hosting on heroku (0.5 days)
 
-### 2. splash page/user authentication (2 days)
+### 2. splash page / user authentication (2 days)
 + users who are not logged in will land on the splash page
 + users can navigate the splash page to learn about the accord app, login into an existing account or sign up
 + users can create an account using a unique username
