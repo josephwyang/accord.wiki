@@ -5,7 +5,6 @@
 | `username`        | string    | not null, limit: 32        |
 | `email`           | string    | not null, indexed, unique  |
 | `password_digest` | string    | not null                   |
-| `image_url`       | string    |                            |
 | `date_of_birth`   | date      |                            |
 | `tag`             | string    | not null, limit: 4         |
 | `phone_number`    | string    | indexed, unique, limit: 11 |
@@ -17,6 +16,7 @@
 + `tag` has a minimum length of 4
 + index on `[:username, :tag], unique: true`
 + passwords (used to create `password_digests`) has a minimum length of 6
++ has a profile picture stored through AWS
 
 ## friendships
 | column name  | data type | details               |
@@ -36,9 +36,10 @@
 |--------------|-----------|-----------------------|
 | `id`         | integer   | not null, primary key |
 | `name`       | string    | not null              |
-| `image_url`  | string    |                       |
 | `created_at` | datetime  | not null              |
 | `updated_at` | datatime  | not null              |
+
++ has a server picture stored through AWS
 
 ## channels
 | column name  | data type | details               |
