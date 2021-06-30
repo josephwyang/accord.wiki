@@ -11,23 +11,20 @@
         accordTag: "jo#0045",
         email: "example@email.com",
         phoneNumber: "12345678910",
-        imageUrl: "path/to/jo_smiling.img",
         status: "online"
       },
 
       // a user the current user can see through dm
       8: {
         id: 8,
-        accord: "isaac#0008",
-        imageUrl: "path/to/isaac_yawning.img",
+        accordTag: "isaac#0008",
         status: "idle"
       },
 
       // a user the current user can see through mutual servers
       16: {
         id: 16,
-        accord: "eric#0016",
-        imageUrl: "path/to/eric_sneezing.img",
+        accordTag: "eric#0016",
         status: "offline"
       }
     },
@@ -45,15 +42,15 @@
     servers: {
       11: {
         id: 11,
-        name: "best server",
-        imageUrl: "path/to/group_photo.img"
+        owner_id: 45,
+        name: "best server"
       },
 
       // the mutual server with eric#0016
       29: {
         id: 29,
-        name: "aA 04-19-21",
-        imageUrl: "path/to/aA_logo.img"
+        owner_id: 16,
+        name: "aA 04-19-21"
       }
     },
 
@@ -95,7 +92,7 @@
         serverId: 29
       },
 
-      // the membership for eric#0016, a mutual member
+      // the memberships for "aA 04-19-21"
       259: {
         id: 259,
         userId: 16,
