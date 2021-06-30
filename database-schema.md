@@ -104,7 +104,6 @@
 | `id`         | integer   | not null, primary key              |
 | `reactor_id` | integer   | not null, foreign key, indexed     |
 | `message_id` | integer   | not null, foreign key, indexed     |
-| `emoji`      | string    | not null                           |
 | `created_at` | datetime  | not null                           |
 | `updated_at` | datatime  | not null                           |
 
