@@ -109,4 +109,3 @@
 
 + `reactor_id` references `users`
 + `message_id` references `messages`
-+ index on `[:reactor_id, :message_id], unique: true`
