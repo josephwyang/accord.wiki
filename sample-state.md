@@ -11,6 +11,7 @@
         accordTag: "jo#0045",
         email: "example@email.com",
         phoneNumber: "12345678910",
+        imageUrl: example.com/jo_smiling.img",
         status: "online"
       },
 
@@ -18,6 +19,7 @@
       8: {
         id: 8,
         accordTag: "isaac#0008",
+        imageUrl: "example.com/isaac_yawning.img",
         status: "idle"
       },
 
@@ -25,6 +27,7 @@
       16: {
         id: 16,
         accordTag: "eric#0016",
+        imageUrl: "example.com/eric_sneezing.img",
         status: "offline"
       }
     },
@@ -43,14 +46,16 @@
       11: {
         id: 11,
         owner_id: 45,
-        name: "best server"
+        name: "best server",
+        imageUrl: "example.com/group_photo.img"
       },
 
       // the mutual server with eric#0016
       29: {
         id: 29,
         owner_id: 16,
-        name: "aA 04-19-21"
+        name: "aA 04-19-21",
+        imageUrl: "example.com/aA_logo.img"
       }
     },
 
@@ -168,13 +173,13 @@
         id: 175,
         reactorId: 8,
         messageId: 737,
-        emoji: "path/to/heart_eyes.img"
+        emojiUrl: "website.com/heart_eyes.img"
       },
       336: {
         id: 336,
         reactorId: 45,
         messageId: 433,
-        emoji: "path/to/yellow_heart.img"
+        emojiUrl: "website.com/yellow_heart.img"
       }
     }
   },
