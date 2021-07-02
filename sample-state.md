@@ -47,7 +47,9 @@
         id: 11,
         owner_id: 45,
         name: "best server",
-        imageUrl: "example.com/group_photo.img"
+        imageUrl: "example.com/group_photo.img",
+        public: true,
+        genre: "entertainment"
       },
 
       // the mutual server with eric#0016
@@ -55,7 +57,8 @@
         id: 29,
         owner_id: 16,
         name: "aA 04-19-21",
-        imageUrl: "example.com/aA_logo.img"
+        imageUrl: "example.com/aA_logo.img",
+        public: false
       }
     },
 
