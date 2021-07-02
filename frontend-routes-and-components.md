@@ -47,6 +47,12 @@ _the `ServerNav` and `Server` components will not be rendered for `/`, `/signup`
 - `MemberNav`
   - `User`
 
+`/discovery`
+- `ServerGenres`
+  - `ServerGenre`
+- `ServerIndex`
+  - `ServerIndexItem`
+
 ### Other Routes:
 `/`
 - `Splash`
