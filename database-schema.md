@@ -37,6 +37,8 @@
 | `id`         | integer   | not null, primary key              |
 | `owner_id`   | integer   | not null, foreign key, indexed     |
 | `name`       | string    | not null                           |
+| `public`     | boolean   | not null
+| `genre`      | string    |                                    |
 | `created_at` | datetime  | not null                           |
 | `updated_at` | datatime  | not null                           |
 
