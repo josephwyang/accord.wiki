@@ -1,4 +1,4 @@
-[accord](https://accord-chat.herokuapp.com/), a clone of [discord](https://www.discord.com), is an instant messaging application where users can send each other direct messages and join and create servers to build accord communities.
+[accord](https://accord-talk.herokuapp.com/), a clone of [discord](https://www.discord.com), is an instant messaging application where users can send each other direct messages and join and create servers to build accord communities.
 
 this project implements the following mvps:
 
@@ -35,10 +35,22 @@ this project implements the following mvps:
 ***
 
 # bonus
-### search message history
-+ users can search through old messages in their direct messages
-### text editors
-+ users can edit their messages through keyboard shortcuts (i.e. cmd+b to bold text)
+### context menu
++ users can right click on the page on various components to access the relevant context menu
+
+### reactions
++ users can CRUD reactions
++ reactions should be updated in real time
++ users should be able to interact with other users' reactions
++ users should be able to search for reactions
+
+### notifications
++ users will be notified when they receive a message in a dm
++ notifications will occur in real time
+
+***
+
+# future plans
 ### voice channels
 + users can CRUD voice channels
 + users have access to the voice channels in their servers
