@@ -1,4 +1,4 @@
-[accord](https://accord-talk.herokuapp.com/), a clone of [discord](https://www.discord.com), is an instant messaging application where users can send each other direct messages and join and create servers to build accord communities.
+[Accord](https://accord-talk.herokuapp.com/), a clone of [Discord](https://www.discord.com), is an instant messaging application where users can send each other direct messages and join and create servers to build accord communities.
 
 this project implements the following mvps:
 
